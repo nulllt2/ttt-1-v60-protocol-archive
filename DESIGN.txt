@@ -1,0 +1,12 @@
+V60 closure design note
+
+The theory and primary SciQ, LAMBADA and ARC-Easy artifacts are carried forward
+from V59 without changing their arrays. The new primary transfer check is the
+OpenBookQA experiment in PREREGISTRATION.md. That protocol is frozen before
+OpenBookQA test logits are read. It fixes the validation calibration split, the
+complete test evaluation split, the question-piece construction, seven-state
+branch graph, score, threshold grid, beta event bound, tie breaks and failure
+fallback.
+
+The V60 manuscript reports OpenBookQA as a repository-level preregistered
+transfer result. It reports earlier V59 experiments with their original status.

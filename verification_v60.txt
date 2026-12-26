@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "preregistration_sha_ok": true,
+      "input_script_sha_ok": true,
+      "design_manifest_ok": true
+    },
+    {
+      "file": "openbook_qwen.npz",
+      "ok": true,
+      "shapes": {
+        "logits": [
+          1000,
+          7,
+          4
+        ],
+        "target": [
+          1000
+        ],
+        "cal": [
+          1000
+        ]
+      },
+      "shape_ok": true
+    },
+    {
+      "file": "openbook_policy.json",
+      "ok": true
+    },
+    {
+      "file": "openbook_qwen.path.json",
+      "ok": true,
+      "test_accuracy": 0.342,
+      "test_event_rate": 0.054,
+      "calibration_upper95": 0.04581964275099681,
+      "tau": [
+        2.69140625,
+        2.775390625,
+        4.6875
+      ]
+    },
+    {
+      "independent_runs": 20,
+      "independent_ok": true
+    }
+  ],
+  "primary": {
+    "test_accuracy": 0.342,
+    "test_event_rate": 0.054,
+    "calibration_upper95": 0.04581964275099681,
+    "empty_test_accuracy": 0.288,
+    "oracle_test_accuracy": 0.78
+  }
+}
